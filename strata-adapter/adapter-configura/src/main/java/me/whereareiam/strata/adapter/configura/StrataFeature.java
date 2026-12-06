@@ -1,6 +1,6 @@
 package me.whereareiam.strata.adapter.configura;
 
-import me.whereareiam.configura.ConfiguraFeature;
+import me.whereareiam.configura.feature.ConfiguraFeature;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Set;

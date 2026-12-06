@@ -336,8 +336,8 @@ and releases it afterwards.
 ./gradlew test -PintegrationTests=true   # adds the PostgreSQL, MariaDB and MySQL tests, needs Docker
 ```
 
-The Configura adapter needs Configura 2.0.0 or newer, the first release in which a feature can
-reserve keys. The version it is built against is set in `gradle/libs.versions.toml`.
+The Configura adapter needs Configura 3, in which `ConfiguraFeature` lives in
+`me.whereareiam.configura.feature`; a feature can reserve keys since Configura 2.0.0. The version it is built against is set in `gradle/libs.versions.toml`.
 
 To build against a Configura change that is not released yet, run `./gradlew publishToMavenLocal`
 in the Configura checkout, which publishes it as version `dev`, and set `configura = "dev"` in
