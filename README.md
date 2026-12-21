@@ -306,6 +306,20 @@ stay ordinary Java migrations, and SQL scripts can share the stream.
 Keep the creation's schema and the migrations in step: the creation describes what the last
 migration leaves behind.
 
+A new installation can also be written down as a script, for a database Strata cannot reach, to be
+run there by a person or another tool. The script creates the schema's tables and records the
+stream at its latest version with a `creation` entry in `strata_history`, exactly as the creation
+does, so Strata applies nothing when it starts on that database later:
+
+```java
+List<String> statements = StreamScript.of(Dialect.named("PostgreSQL"))
+        .creation("my-plugin/accounts", Schema.of(accounts), migrations, Instant.now());
+```
+
+The script fails where one of the stream's tables exists; the history table is created unless it
+exists, so the scripts of several streams can run on one database, each after the streams whose
+tables it references. `HistoryTable` holds the history's name, columns and statements.
+
 ## Testing migrations
 
 `MemoryTarget<C>` hands any object to migrations as their context and keeps the history in memory.

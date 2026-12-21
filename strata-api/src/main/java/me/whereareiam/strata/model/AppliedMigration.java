@@ -10,12 +10,18 @@ import java.time.Instant;
  */
 @Value
 public class AppliedMigration {
+	/** Name of the entry recorded for a version a baseline found. */
+	public static final String BASELINE = "baseline";
+
+	/** Name of the entry recorded for a new installation built by the stream's creation action. */
+	public static final String CREATION = "creation";
+
 	/** Version the stream reached with this entry. */
 	int version;
 
 	/**
-	 * Name the migration had when it was applied; {@code baseline} for a version a baseline found,
-	 * {@code creation} for a new installation built by the stream's creation action.
+	 * Name the migration had when it was applied; {@link #BASELINE} for a version a baseline found,
+	 * {@link #CREATION} for a new installation built by the stream's creation action.
 	 */
 	@NotNull String name;
 

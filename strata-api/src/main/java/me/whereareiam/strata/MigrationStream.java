@@ -79,7 +79,7 @@ public final class MigrationStream<C> {
 	 * @return highest declared version, or zero when the stream declares no migration
 	 */
 	public int getLatestVersion() {
-		return migrations.isEmpty() ? 0 : migrations.get(migrations.size() - 1).getVersion();
+		return Migration.latestVersion(migrations);
 	}
 
 	private static <C> List<Migration<? super C>> ordered(String id, List<Migration<? super C>> migrations) {
