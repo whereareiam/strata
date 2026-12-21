@@ -3,6 +3,7 @@ package me.whereareiam.strata;
 import lombok.Getter;
 import org.jetbrains.annotations.NotNull;
 
+import java.util.Collection;
 import java.util.Objects;
 import java.util.regex.Pattern;
 
@@ -42,5 +43,19 @@ public final class Migration<C> {
 		this.version = version;
 		this.name = name;
 		this.action = Objects.requireNonNull(action, "action");
+	}
+
+	/**
+	 * Returns the version a stream of these migrations reaches: the highest one.
+	 *
+	 * @param migrations a stream's migrations, in any order
+	 * @return the highest version, or zero when there is no migration
+	 */
+	public static int latestVersion(@NotNull Collection<? extends Migration<?>> migrations) {
+		int latest = 0;
+		for (Migration<?> migration : migrations)
+			latest = Math.max(latest, migration.getVersion());
+
+		return latest;
 	}
 }

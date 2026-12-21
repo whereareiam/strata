@@ -52,6 +52,21 @@ class SchemaMigrationContainerTest {
 	}
 
 	@Test
+	void scriptsAPostgresInstallationStrataFindsUpToDate() throws Exception {
+		SchemaScenarios.scriptsANewInstallationStrataFindsUpToDate(postgres(), "PostgreSQL");
+	}
+
+	@Test
+	void scriptsAMariaDbInstallationStrataFindsUpToDate() throws Exception {
+		SchemaScenarios.scriptsANewInstallationStrataFindsUpToDate(mariadb(), "MariaDB");
+	}
+
+	@Test
+	void scriptsAMysqlInstallationStrataFindsUpToDate() throws Exception {
+		SchemaScenarios.scriptsANewInstallationStrataFindsUpToDate(mysql(), "MySQL");
+	}
+
+	@Test
 	void createsTheNewestMariaDbSchemaOnANewInstallation() throws Exception {
 		SchemaScenarios.createsTheNewestSchemaOnANewInstallation(mariadb());
 	}

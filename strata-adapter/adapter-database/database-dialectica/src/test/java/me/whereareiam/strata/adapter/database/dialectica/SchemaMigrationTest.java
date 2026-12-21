@@ -32,6 +32,12 @@ class SchemaMigrationTest {
 		SchemaScenarios.appliesSchemaChangesToAnExistingInstallation(dataSource(dialect));
 	}
 
+	@ParameterizedTest
+	@ValueSource(strings = {"h2", "sqlite"})
+	void scriptsANewInstallationStrataFindsUpToDate(String dialect) throws Exception {
+		SchemaScenarios.scriptsANewInstallationStrataFindsUpToDate(dataSource(dialect), dialect.equals("h2") ? "H2" : "SQLite");
+	}
+
 	@Test
 	void takesBackAFailedSchemaMigration() throws Exception {
 		SchemaScenarios.takesBackAFailedSchemaMigration(dataSource("sqlite"));

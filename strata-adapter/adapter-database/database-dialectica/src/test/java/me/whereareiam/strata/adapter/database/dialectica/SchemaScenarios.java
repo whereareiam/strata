@@ -1,5 +1,6 @@
 package me.whereareiam.strata.adapter.database.dialectica;
 
+import me.whereareiam.dialectica.Dialect;
 import me.whereareiam.dialectica.schema.IndexDefinition;
 import me.whereareiam.dialectica.schema.change.AddColumn;
 import me.whereareiam.dialectica.schema.change.CreateIndex;
@@ -14,6 +15,8 @@ import me.whereareiam.strata.model.MigrationReport;
 
 import java.sql.Connection;
 import java.sql.SQLException;
+import java.sql.Statement;
+import java.time.Instant;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CountDownLatch;
@@ -126,6 +129,23 @@ final class SchemaScenarios {
 		assertTrue(second.get().get(60, TimeUnit.SECONDS).isEmpty(), "the second instance changed something");
 		assertEquals(1, creations.get());
 		assertEquals(List.of("3 creation"), history(dataSource));
+	}
+
+	/** A script of the new installation leaves the database where the creation would: nothing is pending after it. */
+	static void scriptsANewInstallationStrataFindsUpToDate(DataSource dataSource, String dialect) throws Exception {
+		DatabaseTarget target = new DatabaseTarget(dataSource);
+		List<String> script = StreamScript.of(Dialect.named(dialect))
+				.creation(AccountStream.STREAM, AccountStream.NEWEST, newest(target).getMigrations(), Instant.now());
+		try (Connection connection = dataSource.getConnection(); Statement statement = connection.createStatement()) {
+			for (String sql : script)
+				statement.execute(sql);
+		}
+
+		assertEquals(List.of("3 creation"), history(dataSource));
+		assertTrue(migrate(newest(target)).isEmpty(), "Strata found the scripted installation behind");
+
+		insert(dataSource, 1, "Alice", "alice");
+		assertThrows(SQLException.class, () -> insert(dataSource, 2, "ALICE", "alice"), "the unique index is missing");
 	}
 
 	private static DatabaseConnection connection(Connection connection) {

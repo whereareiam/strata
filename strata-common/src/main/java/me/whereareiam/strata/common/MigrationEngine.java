@@ -23,8 +23,6 @@ import java.util.OptionalInt;
  * stream.
  */
 public final class MigrationEngine {
-	private static final String BASELINE_NAME = "baseline";
-	private static final String CREATION_NAME = "creation";
 
 	/**
 	 * Runs every pending migration of a stream, recording each as soon as it has succeeded. On a new
@@ -60,7 +58,7 @@ public final class MigrationEngine {
 		if (found.isEmpty()) return install(stream, session);
 
 		int version = found.getAsInt();
-		if (version > 0) session.apply(stream.getId(), context -> {}, entry(version, BASELINE_NAME));
+		if (version > 0) session.apply(stream.getId(), context -> {}, entry(version, AppliedMigration.BASELINE));
 
 		return runPending(stream, session, version);
 	}
@@ -91,11 +89,11 @@ public final class MigrationEngine {
 		int latest = stream.getLatestVersion();
 		MigrationAction<? super C> creation = stream.getCreation();
 		if (creation == null) {
-			session.apply(stream.getId(), context -> {}, entry(latest, BASELINE_NAME));
+			session.apply(stream.getId(), context -> {}, entry(latest, AppliedMigration.BASELINE));
 			return List.of();
 		}
 
-		AppliedMigration entry = entry(latest, CREATION_NAME);
+		AppliedMigration entry = entry(latest, AppliedMigration.CREATION);
 		run(stream, session, creation, entry);
 
 		return List.of(entry);
