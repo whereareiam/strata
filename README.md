@@ -12,15 +12,15 @@ repositories {
 }
 
 dependencies {
-    implementation("me.whereareiam:strata:3.0.0")
+    implementation("me.whereareiam:strata:4.0.0")
 
     // One adapter per kind of thing you migrate:
-    implementation("me.whereareiam:strata-adapter-database:3.0.0")       // a database
-    implementation("me.whereareiam:strata-adapter-database-jdbi:3.0.0")  // ... reached through your Jdbi
-    implementation("me.whereareiam:strata-adapter-database-dialectica:3.0.0") // ... changed through Dialectica
-    implementation("me.whereareiam:strata-adapter-configura:3.0.0")  // config files, through Configura
+    implementation("me.whereareiam:strata-adapter-database:4.0.0")       // a database
+    implementation("me.whereareiam:strata-adapter-database-jdbi:4.0.0")  // ... reached through your Jdbi
+    implementation("me.whereareiam:strata-adapter-database-dialectica:4.0.0") // ... changed through Dialectica 5
+    implementation("me.whereareiam:strata-adapter-configura:4.0.0")  // config files, through Configura 3
 
-    testImplementation("me.whereareiam:strata-adapter-memory:3.0.0") // an in-memory target for tests
+    testImplementation("me.whereareiam:strata-adapter-memory:4.0.0") // an in-memory target for tests
 }
 ```
 
