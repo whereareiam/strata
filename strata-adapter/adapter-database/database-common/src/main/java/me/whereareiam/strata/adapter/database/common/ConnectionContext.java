@@ -2,7 +2,7 @@ package me.whereareiam.strata.adapter.database.common;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 

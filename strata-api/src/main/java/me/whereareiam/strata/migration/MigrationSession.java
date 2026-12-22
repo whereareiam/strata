@@ -1,4 +1,4 @@
-package me.whereareiam.strata;
+package me.whereareiam.strata.migration;
 
 import me.whereareiam.strata.model.AppliedMigration;
 import org.jetbrains.annotations.NotNull;

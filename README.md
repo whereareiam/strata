@@ -35,12 +35,12 @@ database, or your files in a config directory. Version `n` is the state after mi
 ```java
 import me.whereareiam.configura.Config;
 import me.whereareiam.configura.Configura;
-import me.whereareiam.strata.MigrationStream;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.Strata;
 import me.whereareiam.strata.adapter.configura.ConfigContext;
 import me.whereareiam.strata.adapter.configura.ConfiguraTarget;
 import me.whereareiam.strata.adapter.configura.StrataFeature;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
 import me.whereareiam.strata.adapter.database.DatabaseTarget;
 import me.whereareiam.strata.model.MigrationReport;
 

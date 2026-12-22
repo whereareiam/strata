@@ -4,6 +4,8 @@ import me.whereareiam.strata.adapter.memory.MemoryTarget;
 import me.whereareiam.strata.exception.MigrationException;
 import me.whereareiam.strata.exception.MigrationFailedException;
 import me.whereareiam.strata.exception.MigrationVersionException;
+import me.whereareiam.strata.migration.Migration;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.model.AppliedMigration;
 import me.whereareiam.strata.model.MigrationReport;
 import org.junit.jupiter.api.Test;

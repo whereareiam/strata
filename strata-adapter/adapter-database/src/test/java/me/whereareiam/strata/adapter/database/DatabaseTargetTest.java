@@ -1,6 +1,9 @@
 package me.whereareiam.strata.adapter.database;
 
-import me.whereareiam.strata.MigrationSession;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnector;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationSession;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.h2.jdbcx.JdbcDataSource;
 import org.junit.jupiter.api.Test;

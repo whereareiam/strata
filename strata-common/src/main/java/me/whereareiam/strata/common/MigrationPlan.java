@@ -1,9 +1,9 @@
 package me.whereareiam.strata.common;
 
 import lombok.Getter;
-import me.whereareiam.strata.Migration;
-import me.whereareiam.strata.MigrationStream;
 import me.whereareiam.strata.exception.MigrationVersionException;
+import me.whereareiam.strata.migration.Migration;
+import me.whereareiam.strata.migration.MigrationStream;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;

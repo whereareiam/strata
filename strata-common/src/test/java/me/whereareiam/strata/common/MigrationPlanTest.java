@@ -1,8 +1,8 @@
 package me.whereareiam.strata.common;
 
-import me.whereareiam.strata.Migration;
-import me.whereareiam.strata.MigrationStream;
 import me.whereareiam.strata.exception.MigrationVersionException;
+import me.whereareiam.strata.migration.Migration;
+import me.whereareiam.strata.migration.MigrationStream;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

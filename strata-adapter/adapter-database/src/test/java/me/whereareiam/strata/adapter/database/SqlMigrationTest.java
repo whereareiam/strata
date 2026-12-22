@@ -1,6 +1,7 @@
 package me.whereareiam.strata.adapter.database;
 
-import me.whereareiam.strata.Migration;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.Migration;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 

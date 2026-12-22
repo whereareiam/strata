@@ -1,9 +1,10 @@
 package me.whereareiam.strata;
 
-import me.whereareiam.strata.adapter.database.DatabaseConnection;
-import me.whereareiam.strata.adapter.database.DatabaseConnector;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
 import me.whereareiam.strata.adapter.database.DatabaseTarget;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnector;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.model.MigrationReport;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;

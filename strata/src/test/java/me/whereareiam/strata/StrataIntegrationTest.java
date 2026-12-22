@@ -1,5 +1,6 @@
 package me.whereareiam.strata;
 
+import me.whereareiam.strata.migration.MigrationStream;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.node.TextNode;
 import me.whereareiam.configura.Config;
@@ -7,7 +8,7 @@ import me.whereareiam.configura.Configura;
 import me.whereareiam.strata.adapter.configura.ConfigContext;
 import me.whereareiam.strata.adapter.configura.ConfiguraTarget;
 import me.whereareiam.strata.adapter.configura.StrataFeature;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
 import me.whereareiam.strata.adapter.database.DatabaseTarget;
 import me.whereareiam.strata.adapter.database.jdbi.JdbiConnector;
 import me.whereareiam.strata.exception.MigrationFailedException;

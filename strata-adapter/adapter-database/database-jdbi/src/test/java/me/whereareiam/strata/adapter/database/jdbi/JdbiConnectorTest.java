@@ -1,6 +1,6 @@
 package me.whereareiam.strata.adapter.database.jdbi;
 
-import me.whereareiam.strata.adapter.database.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
 import org.jdbi.v3.core.Jdbi;
 import org.junit.jupiter.api.Test;
 

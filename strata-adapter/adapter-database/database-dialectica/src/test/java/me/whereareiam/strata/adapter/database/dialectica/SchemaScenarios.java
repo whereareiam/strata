@@ -5,12 +5,12 @@ import me.whereareiam.dialectica.schema.IndexDefinition;
 import me.whereareiam.dialectica.schema.change.AddColumn;
 import me.whereareiam.dialectica.schema.change.CreateIndex;
 import me.whereareiam.dialectica.schema.change.CreateTable;
-import me.whereareiam.strata.MigrationStream;
-import me.whereareiam.strata.adapter.database.DatabaseConnection;
-import me.whereareiam.strata.adapter.database.DatabaseConnector;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
 import me.whereareiam.strata.adapter.database.DatabaseTarget;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnector;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
 import me.whereareiam.strata.exception.MigrationFailedException;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.model.MigrationReport;
 
 import java.sql.Connection;

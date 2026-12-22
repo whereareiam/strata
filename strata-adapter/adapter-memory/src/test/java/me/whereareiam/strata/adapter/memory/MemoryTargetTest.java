@@ -1,6 +1,6 @@
 package me.whereareiam.strata.adapter.memory;
 
-import me.whereareiam.strata.MigrationSession;
+import me.whereareiam.strata.migration.MigrationSession;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.junit.jupiter.api.Test;
 

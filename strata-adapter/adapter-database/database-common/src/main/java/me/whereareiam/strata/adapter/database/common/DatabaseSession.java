@@ -1,10 +1,10 @@
 package me.whereareiam.strata.adapter.database.common;
 
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.MigrationSession;
-import me.whereareiam.strata.adapter.database.DatabaseConnection;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
 import me.whereareiam.strata.adapter.database.common.lock.DatabaseLock;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationAction;
+import me.whereareiam.strata.migration.MigrationSession;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.jetbrains.annotations.NotNull;
 

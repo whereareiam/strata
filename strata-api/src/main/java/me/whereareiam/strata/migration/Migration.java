@@ -1,4 +1,4 @@
-package me.whereareiam.strata;
+package me.whereareiam.strata.migration;
 
 import lombok.Getter;
 import org.jetbrains.annotations.NotNull;

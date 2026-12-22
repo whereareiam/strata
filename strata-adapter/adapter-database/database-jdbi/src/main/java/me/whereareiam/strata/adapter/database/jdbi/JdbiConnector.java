@@ -1,8 +1,8 @@
 package me.whereareiam.strata.adapter.database.jdbi;
 
 import lombok.RequiredArgsConstructor;
-import me.whereareiam.strata.adapter.database.DatabaseConnection;
-import me.whereareiam.strata.adapter.database.DatabaseConnector;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnector;
 import org.jdbi.v3.core.Handle;
 import org.jdbi.v3.core.Jdbi;
 import org.jetbrains.annotations.NotNull;
