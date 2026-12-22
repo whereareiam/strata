@@ -2,8 +2,8 @@ package me.whereareiam.strata.adapter.database.dialectica;
 
 import me.whereareiam.dialectica.Dialectica;
 import me.whereareiam.dialectica.schema.Schema;
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationAction;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Objects;

@@ -1,8 +1,8 @@
 package me.whereareiam.strata.adapter.database.common;
 
 import lombok.RequiredArgsConstructor;
-import me.whereareiam.strata.adapter.database.DatabaseConnection;
-import me.whereareiam.strata.adapter.database.DatabaseConnector;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnection;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnector;
 import org.jetbrains.annotations.NotNull;
 
 import java.sql.Connection;

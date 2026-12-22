@@ -1,12 +1,12 @@
 package me.whereareiam.strata.common;
 
-import me.whereareiam.strata.Migration;
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.MigrationBaseline;
-import me.whereareiam.strata.MigrationSession;
-import me.whereareiam.strata.MigrationStream;
 import me.whereareiam.strata.exception.MigrationException;
 import me.whereareiam.strata.exception.MigrationFailedException;
+import me.whereareiam.strata.migration.Migration;
+import me.whereareiam.strata.migration.MigrationAction;
+import me.whereareiam.strata.migration.MigrationBaseline;
+import me.whereareiam.strata.migration.MigrationSession;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.jetbrains.annotations.NotNull;
 

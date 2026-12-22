@@ -1,4 +1,4 @@
-package me.whereareiam.strata.adapter.database;
+package me.whereareiam.strata.adapter.database.connection;
 
 import lombok.AccessLevel;
 import lombok.NoArgsConstructor;

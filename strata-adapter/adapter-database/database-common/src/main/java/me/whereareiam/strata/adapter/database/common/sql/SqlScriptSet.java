@@ -1,8 +1,8 @@
 package me.whereareiam.strata.adapter.database.common.sql;
 
 import lombok.Getter;
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationAction;
 import org.jetbrains.annotations.NotNull;
 
 import java.io.IOException;

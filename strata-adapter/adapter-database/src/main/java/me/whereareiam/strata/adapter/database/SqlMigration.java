@@ -1,7 +1,8 @@
 package me.whereareiam.strata.adapter.database;
 
-import me.whereareiam.strata.Migration;
 import me.whereareiam.strata.adapter.database.common.sql.SqlScriptSet;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.Migration;
 import org.jetbrains.annotations.NotNull;
 
 import java.io.IOException;

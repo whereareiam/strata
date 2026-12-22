@@ -1,8 +1,8 @@
 package me.whereareiam.strata.adapter.database.common;
 
 import lombok.RequiredArgsConstructor;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
-import me.whereareiam.strata.adapter.database.HistoryTable;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.adapter.database.connection.HistoryTable;
 import me.whereareiam.strata.model.AppliedMigration;
 
 import java.sql.PreparedStatement;

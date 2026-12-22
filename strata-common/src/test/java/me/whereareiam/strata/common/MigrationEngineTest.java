@@ -1,10 +1,10 @@
 package me.whereareiam.strata.common;
 
-import me.whereareiam.strata.Migration;
-import me.whereareiam.strata.MigrationStream;
-import me.whereareiam.strata.MigrationTarget;
 import me.whereareiam.strata.exception.MigrationException;
 import me.whereareiam.strata.exception.MigrationFailedException;
+import me.whereareiam.strata.migration.Migration;
+import me.whereareiam.strata.migration.MigrationStream;
+import me.whereareiam.strata.migration.MigrationTarget;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.junit.jupiter.api.Test;
 

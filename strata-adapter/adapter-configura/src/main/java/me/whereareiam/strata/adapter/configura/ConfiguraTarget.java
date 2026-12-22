@@ -2,8 +2,8 @@ package me.whereareiam.strata.adapter.configura;
 
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import me.whereareiam.configura.Configura;
-import me.whereareiam.strata.MigrationSession;
-import me.whereareiam.strata.MigrationTarget;
+import me.whereareiam.strata.migration.MigrationSession;
+import me.whereareiam.strata.migration.MigrationTarget;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 

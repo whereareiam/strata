@@ -2,6 +2,8 @@ package me.whereareiam.strata;
 
 import me.whereareiam.strata.common.MigrationEngine;
 import me.whereareiam.strata.exception.MigrationException;
+import me.whereareiam.strata.migration.Migration;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.model.AppliedMigration;
 import me.whereareiam.strata.model.MigrationReport;
 import org.jetbrains.annotations.NotNull;

@@ -1,9 +1,11 @@
 package me.whereareiam.strata.adapter.database;
 
-import me.whereareiam.strata.MigrationSession;
-import me.whereareiam.strata.MigrationTarget;
 import me.whereareiam.strata.adapter.database.common.DataSourceConnector;
 import me.whereareiam.strata.adapter.database.common.DatabaseSession;
+import me.whereareiam.strata.adapter.database.connection.DatabaseConnector;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationSession;
+import me.whereareiam.strata.migration.MigrationTarget;
 import org.jetbrains.annotations.NotNull;
 
 import java.time.Duration;

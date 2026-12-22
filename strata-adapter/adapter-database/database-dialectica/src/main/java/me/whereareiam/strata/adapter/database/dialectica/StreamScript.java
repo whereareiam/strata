@@ -5,8 +5,8 @@ import me.whereareiam.dialectica.Dialectica;
 import me.whereareiam.dialectica.ScriptRenderer;
 import me.whereareiam.dialectica.schema.Schema;
 import me.whereareiam.dialectica.schema.type.ColumnType;
-import me.whereareiam.strata.Migration;
-import me.whereareiam.strata.adapter.database.HistoryTable;
+import me.whereareiam.strata.adapter.database.connection.HistoryTable;
+import me.whereareiam.strata.migration.Migration;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.jetbrains.annotations.NotNull;
 

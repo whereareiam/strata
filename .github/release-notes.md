@@ -1,16 +1,17 @@
 ---
-version: 4.0.0
+version: 5.0.0
 ---
 
-# Strata 4.0.0 - Installation Scripts
+# Strata 5.0.0 - A Package Per Module
 
-A stream's new installation can now be written down as a SQL script of any dialect: its tables, and the history
-entry that tells Strata the stream is up to date, so a database filled from the script by its own client is one
-Strata applies nothing to. Strata now builds on Dialectica 5 and Configura 3.
+Every module's packages are now its own, so Strata loads where Java's module system is in force, such as NeoForge on
+Minecraft 1.21.1. The migration contracts moved for it; nothing about how migrations run changed.
 
 ## Upgrading
 
-- `strata-adapter-database-dialectica` needs Dialectica 5.0.0. Its schema side is unchanged; what changed for
-  entities is in Dialectica's 5.0.0 notes.
-- `strata-adapter-configura` needs Configura 3.0.0. A Configura feature's import moved to
-  `me.whereareiam.configura.feature.ConfiguraFeature`; `StrataFeature` itself is used as before.
+- `Migration`, `MigrationAction`, `MigrationBaseline`, `MigrationSession`, `MigrationStream` and `MigrationTarget` are
+  in `me.whereareiam.strata.migration` instead of `me.whereareiam.strata`. `Strata` itself stays where it was.
+- `DatabaseConnection`, `DatabaseConnector`, `DatabaseContext` and `HistoryTable` are in
+  `me.whereareiam.strata.adapter.database.connection` instead of `me.whereareiam.strata.adapter.database`.
+  `DatabaseTarget` and `SqlMigration` stay where they were.
+- Only imports change; what Strata recorded about an installation stays valid.

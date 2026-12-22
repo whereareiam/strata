@@ -13,7 +13,7 @@ ones an installation has not seen yet and remembers them.
 - `strata-adapter/*`: one module per kind of target, published as `strata-adapter-<name>`.
   - `adapter-configura`: config files through Configura.
   - `adapter-database`: databases through JDBC, with SQL scripts; its members are
-    `database-api` (the `DatabaseConnector` contract), `database-common`, `database-jdbi` (a
+    `database-api` (the contracts in `connection`, such as `DatabaseConnector`), `database-common`, `database-jdbi` (a
     connector through Jdbi) and `database-dialectica` (creation and schema migrations as Dialectica
     schemas).
   - `adapter-memory`: an in-memory target for tests.
@@ -21,6 +21,10 @@ ones an installation has not seen yet and remembers them.
   from `VERSION`).
 
 Keep an adapter's library out of every module but its own; `strata` itself has no dependencies.
+
+Applications start at `strata`'s `Strata` and use `strata-api`, whose contracts are in `migration`; they never touch
+a `-common` module, so no module passes one on (`api`). No two modules hold the same package, which NeoForge on
+Minecraft 1.21.1 refuses. `verifyModules`, part of `check`, holds both.
 
 ## Build and test
 

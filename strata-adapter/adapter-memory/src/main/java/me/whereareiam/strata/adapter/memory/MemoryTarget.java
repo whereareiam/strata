@@ -2,9 +2,9 @@ package me.whereareiam.strata.adapter.memory;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.MigrationSession;
-import me.whereareiam.strata.MigrationTarget;
+import me.whereareiam.strata.migration.MigrationAction;
+import me.whereareiam.strata.migration.MigrationSession;
+import me.whereareiam.strata.migration.MigrationTarget;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.jetbrains.annotations.NotNull;
 

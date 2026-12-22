@@ -8,12 +8,12 @@ import me.whereareiam.dialectica.schema.change.AddColumn;
 import me.whereareiam.dialectica.schema.change.CreateIndex;
 import me.whereareiam.dialectica.schema.change.CreateTable;
 import me.whereareiam.dialectica.schema.type.ColumnType;
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.MigrationSession;
-import me.whereareiam.strata.MigrationStream;
 import me.whereareiam.strata.Strata;
-import me.whereareiam.strata.adapter.database.DatabaseContext;
 import me.whereareiam.strata.adapter.database.DatabaseTarget;
+import me.whereareiam.strata.adapter.database.connection.DatabaseContext;
+import me.whereareiam.strata.migration.MigrationAction;
+import me.whereareiam.strata.migration.MigrationSession;
+import me.whereareiam.strata.migration.MigrationStream;
 import me.whereareiam.strata.model.MigrationReport;
 
 import java.sql.Connection;

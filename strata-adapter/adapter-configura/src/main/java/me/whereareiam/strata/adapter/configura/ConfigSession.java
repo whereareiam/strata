@@ -3,9 +3,9 @@ package me.whereareiam.strata.adapter.configura;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import me.whereareiam.configura.Configura;
-import me.whereareiam.strata.MigrationAction;
-import me.whereareiam.strata.MigrationSession;
 import me.whereareiam.strata.adapter.configura.journal.CommitJournal;
+import me.whereareiam.strata.migration.MigrationAction;
+import me.whereareiam.strata.migration.MigrationSession;
 import me.whereareiam.strata.model.AppliedMigration;
 import org.jetbrains.annotations.NotNull;
 
